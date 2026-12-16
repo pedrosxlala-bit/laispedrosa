@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Lais Pedrosa · CV</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..700&display=block" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 0; }
+  :root { --ink:#2E2E2E; --muted:#5F5862; --deep:#4A102D; --data:#7B1E5A; --accent:#C2187A; --line:#E3D6E2; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body { font-family: "Bricolage Grotesque", Arial, sans-serif; color: var(--ink); font-size: 9.3pt; line-height: 1.355; }
+  .page { width: 210mm; padding: 10mm 15mm 8mm; }
+  header { border-bottom: 1.5px solid var(--deep); padding-bottom: 9pt; margin-bottom: 11pt; }
+  h1 { font-size: 27pt; line-height: 1; margin: 0 0 4pt; color: var(--deep); font-weight: 700; letter-spacing: -.03em; font-variation-settings: "opsz" 96; }
+  .role { font-size: 11.5pt; font-weight: 600; color: var(--data); margin: 0 0 6pt; }
+  .contacts { margin: 0; color: var(--muted); font-size: 8.4pt; white-space: nowrap; }
+  .contacts a { color: inherit; text-decoration: none; }
+  .contacts span + span::before { content: "·"; margin: 0 4pt; color: var(--accent); }
+  section { margin-bottom: 6.5pt; }
+  h2 { font-size: 9pt; font-weight: 700; letter-spacing: 0; text-transform: uppercase; color: var(--deep); margin: 0 0 5pt; padding-bottom: 3pt; border-bottom: 1px solid var(--line); }
+  p { margin: 0; }
+  .item { margin-bottom: 5.5pt; break-inside: avoid; }
+  .item:last-child { margin-bottom: 0; }
+  .row { display: flex; justify-content: space-between; gap: 12pt; align-items: baseline; }
+  .title { font-weight: 600; color: var(--ink); text-decoration: none; }
+  .org { color: var(--data); font-weight: 500; }
+  .date { color: var(--muted); font-size: 8.6pt; white-space: nowrap; }
+  ul { margin: 2pt 0 0; padding-left: 12pt; }
+  li { margin: 0 0 .5pt; }
+  li::marker { color: var(--accent); }
+  .skills p { margin: 0 0 1.5pt; }
+  .skills b { font-weight: 600; color: var(--deep); }
+  .two { display: grid; grid-template-columns: 1.55fr 1fr; gap: 16pt; }
+  .muted { color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <h1>Lais Pedrosa</h1>
+    <p class="role">Data Analyst · Biomedical Scientist and Biologist</p>
+    <p class="contacts">
+      <span>Recife, Brazil</span>
+      <span><a href="mailto:pedrosxlala@gmail.com">pedrosxlala@gmail.com</a></span>
+      <span><a href="https://lattes.cnpq.br/7821630617916827">lattes.cnpq.br/7821630617916827</a></span>
+      <span><a href="https://orcid.org/0009-0006-5714-4365">orcid.org/0009-0006-5714-4365</a></span>
+    </p>
+  </header>
+
+  <section>
+    <h2>Summary</h2>
+    <p>Data analyst, biomedical scientist (UFPE) and biologist (UNICAP). From raw microdata to dashboard with R, Python, SQL and Power BI on public health data, with scientific rigor and clear communication.</p>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <div class="skills">
+      <p><b>Data analysis and wrangling:</b> R, Python (pandas), SQL (DuckDB), Excel, Google Sheets</p>
+      <p><b>Visualization and communication:</b> Power BI (DAX, Power Query), Quarto, dashboards, PowerPoint, Slides</p>
+      <p><b>Productivity:</b> Microsoft Office and Google Workspace</p>
+      <p><b>Methods:</b> exploratory data analysis, statistical analysis, time series, scientific method</p>
+      <p><b>Domain:</b> public health, epidemiology, clinical laboratory</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Data projects</h2>
+    <div class="item">
+      <div class="row"><p><a class="title" href="https://pedrosxlala-bit.github.io/sus-avoidable-hospitalization-costs-pe/analise.html">The cost of avoidable SUS hospitalizations in Pernambuco (2015–2025)</a></p><p class="date">2026</p></div>
+      <p class="org">Independent project · Python, SQL (DuckDB), R and Power BI</p>
+      <ul>
+        <li>End-to-end pipeline on 6.4 million hospitalizations (DATASUS microdata): collection in Python, modeling in SQL, analysis and report in R/Quarto, and a Power BI dashboard (star schema, DAX and map).</li>
+        <li>Adjusting for inflation changed the conclusion: nominal spending rose 42%, but real spending fell 16% (R$ 1.56 billion over 11 years), while the avoidable hospitalization rate rose from 91 to 102 per 10,000 inhabitants.</li>
+      </ul>
+    </div>
+    <div class="item">
+      <div class="row"><p><a class="title" href="https://github.com/pedrosxlala-bit/sus-hospitalization-rates-rmr">SUS hospitalization rates in the Recife Metropolitan Region (2025)</a></p><p class="date">2026</p></div>
+      <p class="org">Independent project · Python (pandas) and Power BI</p>
+      <ul><li>Rate per 1,000 inhabitants in 14 municipalities (DATASUS and IBGE); Power BI dashboard with DAX and a choropleth map.</li></ul>
+    </div>
+    <div class="item">
+      <div class="row"><p><a class="title" href="https://repositorio.ufpe.br/handle/123456789/69613">Impact of the Covid-19 pandemic on hospital morbidity in Brazil’s public health system (2017–2025)</a></p><p class="date">2026</p></div>
+      <p class="org">Undergraduate thesis · Biomedical Science, UFPE · a paper based on it is in the publication process</p>
+      <ul>
+        <li>Nine years of public hospital-morbidity data from SUS (Brazil’s Unified Health System), cleaned and analyzed entirely in R, to measure how the pandemic changed demand for hospital admissions.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Experience</h2>
+    <div class="item">
+      <div class="row"><p><span class="title">Clinical laboratory</span> · <span class="org">Hospital Correia Picanço</span></p><p class="date">7 months</p></div>
+      <ul><li>Clinical lab routines, including cerebrospinal fluid (CSF) analysis, at a reference hospital for meningitis and HIV.</li></ul>
+    </div>
+    <div class="item">
+      <div class="row"><p><span class="title">Research intern (volunteer)</span> · <span class="org">Environmental Sciences Research Center, UNICAP</span></p><p class="date">2018 – 2019</p></div>
+      <ul><li>Environmental biotechnology research, with a poster at the 10th Brazilian Symposium on Environmental Engineering (2019); also a volunteer intern at the UNICAP Herbarium.</li></ul>
+    </div>
+    <div class="item">
+      <div class="row"><p><span class="title">Teaching and outreach</span> · <span class="org">UNICAP</span></p><p class="date">2018 – 2019</p></div>
+      <ul><li>PIBID/CAPES teaching scholar (activities to encourage science in schools); teaching assistant in Anatomy I and science communication guide; lead of the Católica IN outreach project.</li></ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <div class="item">
+      <div class="row"><p><span class="title">B.Sc. in Biomedical Science</span> · <span class="org">Federal University of Pernambuco (UFPE)</span></p><p class="date">2022 – 2026</p></div>
+    </div>
+    <div class="item">
+      <div class="row"><p><span class="title">Teaching Degree in Biological Sciences</span> · <span class="org">Catholic University of Pernambuco (UNICAP)</span></p><p class="date">2017 – 2020</p></div>
+      <p class="muted">Graduated with academic honors (Láurea Acadêmica)</p>
+    </div>
+  </section>
+
+  <div class="two">
+    <section>
+      <h2>Courses</h2>
+      <ul>
+        <li>SQL · Getulio Vargas Foundation, FGV (24h, 2026)</li>
+        <li>Power BI · Microsoft (40h, 2026)</li>
+        <li>Introduction to Python 1 and 2 · USP (180h, 2023)</li>
+        <li>Programming Principles · University of Edinburgh (40h, 2023)</li>
+        <li>Industrial Qualification: production and logistics, occupational safety, environment, oil and gas · Workplus (144h, 2016)</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Languages</h2>
+      <ul>
+        <li>Portuguese · native</li>
+        <li>English · advanced</li>
+        <li>Spanish · intermediate</li>
+        <li>Italian · basic</li>
+      </ul>
+    </section>
+  </div>
+</div>
+</body>
+</html>

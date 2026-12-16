@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#F7F3F7" />
+  <title>O custo das internações evitáveis no SUS em Pernambuco (2015–2025) · Lais Pedrosa</title>
+  <meta name="description" content="Quanto o SUS gastou em Pernambuco, de 2015 a 2025, com internações que a atenção primária poderia ter evitado. Análise de 6,4 milhões de internações com Python, SQL, R e Power BI." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body class="page" data-title-key="ica.title">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-github" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></symbol>
+    <symbol id="i-doc" viewBox="0 0 24 24"><path d="M6 2h8.5L20 7.5V20a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zm8 1.8V8h4.2zM7.5 11v1.6h9V11zm0 3.4V16h9v-1.6zm0 3.4v1.6h6v-1.6z"/></symbol>
+  </svg>
+
+  <header class="nav">
+    <a href="../index.html" class="nav__logo" aria-label="Lais Pedrosa, início"><span aria-hidden="true">LP</span><span class="nav__dot">.</span></a>
+    <nav class="nav__links" aria-label="Principal">
+      <a href="../index.html#sobre" data-i18n="nav.about">Sobre</a>
+      <a href="../index.html#projetos" data-i18n="nav.projects">Projetos</a>
+      <a href="../index.html#contato" data-i18n="nav.contact">Contato</a>
+    </nav>
+    <button class="lang" id="lang-toggle" type="button" aria-label="Switch to English">EN</button>
+  </header>
+
+  <main class="project">
+    <a class="project__back" href="../index.html#projetos" data-i18n="back">← Voltar aos projetos</a>
+    <p class="eyebrow" data-i18n="ica.eyebrow">Projeto · Saúde pública, custos e dados</p>
+    <h1 class="project__title" data-i18n="ica.title">O custo das internações evitáveis no SUS em Pernambuco (2015–2025)</h1>
+    <p class="project__lead" data-i18n="ica.lead"></p>
+    <div class="project__actions">
+      <div class="card__tags">
+        <span class="tag tag--health" data-i18n="tags.health">Saúde</span>
+        <span class="tag tag--data" data-i18n="tags.data">Dados</span>
+        <span class="tag tag--code" data-i18n="tags.code">Código</span>
+      </div>
+      <div class="project__buttons">
+        <a class="btn btn--primary" href="https://pedrosxlala-bit.github.io/sus-avoidable-hospitalization-costs-pe/analise.html" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-doc" /></svg><span data-i18n="ica.report">Ler o relatório completo</span></a>
+        <a class="btn" href="https://github.com/pedrosxlala-bit/sus-avoidable-hospitalization-costs-pe" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-github" /></svg><span data-i18n="rmr.github">Ver código no GitHub</span></a>
+      </div>
+    </div>
+
+    <figure class="project__media">
+      <img src="../assets/projetos/custos-icsap/painel-custo.webp" width="1317" height="741" alt="Painel no Power BI com o custo das internações evitáveis por ano e por grupo de doenças" />
+      <figcaption data-i18n="ica.cap1"></figcaption>
+    </figure>
+
+    <ul class="project__kpis">
+      <li><strong>R$ 1,56 bi</strong><span data-i18n="ica.k1"></span></li>
+      <li><strong>−16%</strong><span data-i18n="ica.k2"></span></li>
+      <li><strong>91 → 102</strong><span data-i18n="ica.k3"></span></li>
+      <li><strong>6,4 mi</strong><span data-i18n="ica.k4"></span></li>
+    </ul>
+
+    <div class="project__grid">
+      <section class="project__block">
+        <h2 data-i18n="rmr.q.title">Pergunta</h2>
+        <p class="project__question" data-i18n="ica.q"></p>
+      </section>
+      <section class="project__block">
+        <h2 data-i18n="rmr.d.title">Dados</h2>
+        <p data-i18n="ica.d"></p>
+      </section>
+      <section class="project__block">
+        <h2 data-i18n="rmr.w.title">O que eu fiz</h2>
+        <ul><li data-i18n="ica.w1"></li><li data-i18n="ica.w2"></li><li data-i18n="ica.w3"></li><li data-i18n="ica.w4"></li></ul>
+      </section>
+      <section class="project__block">
+        <h2 data-i18n="rmr.r.title">Resultados</h2>
+        <ul><li data-i18n="ica.r1"></li><li data-i18n="ica.r2"></li><li data-i18n="ica.r3"></li><li data-i18n="ica.r4"></li><li data-i18n="ica.r5"></li><li data-i18n="ica.r6"></li></ul>
+      </section>
+    </div>
+
+    <figure class="project__media">
+      <img src="../assets/projetos/custos-icsap/taxa.webp" width="1350" height="750" loading="lazy" alt="Gráfico de linha das internações evitáveis por 10 mil habitantes em Pernambuco, de 2015 a 2025" />
+      <figcaption data-i18n="ica.cap2"></figcaption>
+    </figure>
+
+    <figure class="project__media">
+      <img src="../assets/projetos/custos-icsap/painel-territorio.webp" width="1317" height="732" loading="lazy" alt="Painel no Power BI com mapa da taxa por município e gráfico de cobertura da atenção primária contra a taxa" />
+      <figcaption data-i18n="ica.cap3"></figcaption>
+    </figure>
+
+    <div class="project__grid">
+      <section class="project__block">
+        <h2 data-i18n="ica.l.title">Limitações</h2>
+        <p data-i18n="ica.l"></p>
+      </section>
+      <section class="project__block">
+        <h2 data-i18n="rmr.t.title">Ferramentas</h2>
+        <p class="project__tools">Python · pandas · DuckDB (SQL) · R · tidyverse · ggplot2 · sf · Quarto · Power BI (Power Query, DAX, Shape Map) · mapshaper</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>Lais Pedrosa · <span id="year">2026</span> · <span data-i18n="footer.made">feito com cuidado</span></p>
+  </footer>
+
+  <script src="../js/i18n.js"></script>
+  <script src="../js/reveal.js"></script>
+  <script src="../js/totop.js"></script>
+  <script src="../js/page.js"></script>
+</body>
+</html>

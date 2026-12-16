@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#F7F3F7" />
+  <title>Taxas de internação no SUS na RMR (2025) · Lais Pedrosa</title>
+  <meta name="description" content="Análise de dados públicos do DATASUS e do IBGE em Python, com painel no Power BI e mapa por município da Região Metropolitana do Recife." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body class="page" data-title-key="rmr.title">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-github" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></symbol>
+  </svg>
+
+  <header class="nav">
+    <a href="../index.html" class="nav__logo" aria-label="Lais Pedrosa, início"><span aria-hidden="true">LP</span><span class="nav__dot">.</span></a>
+    <nav class="nav__links" aria-label="Principal">
+      <a href="../index.html#sobre" data-i18n="nav.about">Sobre</a>
+      <a href="../index.html#projetos" data-i18n="nav.projects">Projetos</a>
+      <a href="../index.html#contato" data-i18n="nav.contact">Contato</a>
+    </nav>
+    <button class="lang" id="lang-toggle" type="button" aria-label="Switch to English">EN</button>
+  </header>
+
+  <main class="project">
+    <a class="project__back" href="../index.html#projetos" data-i18n="back">← Voltar aos projetos</a>
+    <p class="eyebrow" data-i18n="rmr.eyebrow">Projeto · Saúde pública e dados</p>
+    <h1 class="project__title" data-i18n="rmr.title">Taxas de internação no SUS na Região Metropolitana do Recife (2025)</h1>
+    <p class="project__lead" data-i18n="rmr.lead">Análise de dados públicos do DATASUS e do IBGE em Python, com painel interativo no Power BI e mapa por município.</p>
+    <div class="project__actions">
+      <div class="card__tags">
+        <span class="tag tag--health" data-i18n="tags.health">Saúde</span>
+        <span class="tag tag--data" data-i18n="tags.data">Dados</span>
+        <span class="tag tag--code" data-i18n="tags.code">Código</span>
+      </div>
+      <a class="btn" href="https://github.com/pedrosxlala-bit/sus-hospitalization-rates-rmr" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-github" /></svg><span data-i18n="rmr.github">Ver código no GitHub</span></a>
+    </div>
+
+    <figure class="project__media">
+      <video class="project__video" autoplay muted loop playsinline preload="metadata" poster="../assets/projetos/internacoes-rmr/painel.webp" aria-label="Painel no Power BI em funcionamento">
+        <source src="../assets/projetos/internacoes-rmr/painel.webm" type="video/webm" />
+        <source src="../assets/projetos/internacoes-rmr/painel.mp4" type="video/mp4" />
+      </video>
+      <figcaption data-i18n="rmr.caption">Painel interativo no Power BI.</figcaption>
+    </figure>
+
+    <ul class="project__kpis">
+      <li><strong>73,6</strong><span data-i18n="rmr.k1">taxa na RMR (por mil hab.)</span></li>
+      <li><strong>291.744</strong><span data-i18n="rmr.k2">internações em 2025</span></li>
+      <li><strong>14</strong><span data-i18n="rmr.k3">municípios analisados</span></li>
+    </ul>
+
+    <div class="project__grid">
+      <section class="project__block">
+        <h2 data-i18n="rmr.q.title">Pergunta</h2>
+        <p class="project__question" data-i18n="rmr.q"></p>
+      </section>
+      <section class="project__block">
+        <h2 data-i18n="rmr.d.title">Dados</h2>
+        <p data-i18n="rmr.d"></p>
+      </section>
+      <section class="project__block">
+        <h2 data-i18n="rmr.w.title">O que eu fiz</h2>
+        <ul><li data-i18n="rmr.w1"></li><li data-i18n="rmr.w2"></li></ul>
+      </section>
+      <section class="project__block">
+        <h2 data-i18n="rmr.r.title">Resultados</h2>
+        <ul><li data-i18n="rmr.r1"></li><li data-i18n="rmr.r2"></li><li data-i18n="rmr.r3"></li><li data-i18n="rmr.r4"></li></ul>
+      </section>
+    </div>
+
+    <figure class="project__media">
+      <img src="../assets/projetos/internacoes-rmr/tabela.webp" width="1319" height="736" loading="lazy" alt="Tabela com internações, população e taxa por município" />
+      <figcaption data-i18n="rmr.table">Números detalhados por município.</figcaption>
+    </figure>
+
+    <section class="project__block">
+      <h2 data-i18n="rmr.t.title">Ferramentas</h2>
+      <p class="project__tools">Python · pandas · Jupyter · Power BI · DAX · Power Query · mapshaper</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Lais Pedrosa · <span id="year">2026</span> · <span data-i18n="footer.made">feito com cuidado</span></p>
+  </footer>
+
+  <script src="../js/i18n.js"></script>
+  <script src="../js/reveal.js"></script>
+  <script src="../js/totop.js"></script>
+  <script src="../js/page.js"></script>
+</body>
+</html>

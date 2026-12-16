@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Lais Pedrosa · Currículo</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..700&display=block" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 0; }
+  :root { --ink:#2E2E2E; --muted:#5F5862; --deep:#4A102D; --data:#7B1E5A; --accent:#C2187A; --line:#E3D6E2; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body { font-family: "Bricolage Grotesque", Arial, sans-serif; color: var(--ink); font-size: 9.3pt; line-height: 1.355; }
+  .page { width: 210mm; padding: 10mm 15mm 8mm; }
+  header { border-bottom: 1.5px solid var(--deep); padding-bottom: 9pt; margin-bottom: 11pt; }
+  h1 { font-size: 27pt; line-height: 1; margin: 0 0 4pt; color: var(--deep); font-weight: 700; letter-spacing: -.03em; font-variation-settings: "opsz" 96; }
+  .role { font-size: 11.5pt; font-weight: 600; color: var(--data); margin: 0 0 6pt; }
+  .contacts { margin: 0; color: var(--muted); font-size: 8.4pt; white-space: nowrap; }
+  .contacts a { color: inherit; text-decoration: none; }
+  .contacts span + span::before { content: "·"; margin: 0 4pt; color: var(--accent); }
+  section { margin-bottom: 6.5pt; }
+  h2 { font-size: 9pt; font-weight: 700; letter-spacing: 0; text-transform: uppercase; color: var(--deep); margin: 0 0 5pt; padding-bottom: 3pt; border-bottom: 1px solid var(--line); }
+  p { margin: 0; }
+  .item { margin-bottom: 5.5pt; break-inside: avoid; }
+  .item:last-child { margin-bottom: 0; }
+  .row { display: flex; justify-content: space-between; gap: 12pt; align-items: baseline; }
+  .title { font-weight: 600; color: var(--ink); text-decoration: none; }
+  .org { color: var(--data); font-weight: 500; }
+  .date { color: var(--muted); font-size: 8.6pt; white-space: nowrap; }
+  ul { margin: 2pt 0 0; padding-left: 12pt; }
+  li { margin: 0 0 .5pt; }
+  li::marker { color: var(--accent); }
+  .skills p { margin: 0 0 1.5pt; }
+  .skills b { font-weight: 600; color: var(--deep); }
+  .two { display: grid; grid-template-columns: 1.55fr 1fr; gap: 16pt; }
+  .muted { color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <h1>Lais Pedrosa</h1>
+    <p class="role">Analista de Dados · Biomédica e Bióloga</p>
+    <p class="contacts">
+      <span>Recife, PE</span>
+      <span><a href="mailto:pedrosxlala@gmail.com">pedrosxlala@gmail.com</a></span>
+      <span><a href="https://lattes.cnpq.br/7821630617916827">lattes.cnpq.br/7821630617916827</a></span>
+      <span><a href="https://orcid.org/0009-0006-5714-4365">orcid.org/0009-0006-5714-4365</a></span>
+    </p>
+  </header>
+
+  <section>
+    <h2>Resumo</h2>
+    <p>Analista de dados, Biomédica (UFPE) e Bióloga (UNICAP). Do microdado ao painel: R, Python, SQL e Power BI aplicados a bases públicas de saúde, com o rigor do método científico e clareza para comunicar resultados a quem decide.</p>
+  </section>
+
+  <section>
+    <h2>Competências</h2>
+    <div class="skills">
+      <p><b>Análise e tratamento de dados:</b> R, Python (pandas), SQL (DuckDB), Excel, Google Sheets</p>
+      <p><b>Visualização e comunicação:</b> Power BI (DAX, Power Query), Quarto, dashboards, apresentações (PowerPoint, Slides)</p>
+      <p><b>Produtividade:</b> Microsoft Office e Google Workspace</p>
+      <p><b>Métodos:</b> análise exploratória, análise estatística, séries temporais, método científico</p>
+      <p><b>Domínio:</b> saúde pública, epidemiologia, análises clínicas</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Projetos de dados</h2>
+    <div class="item">
+      <div class="row"><p><a class="title" href="https://pedrosxlala-bit.github.io/sus-avoidable-hospitalization-costs-pe/analise.html">Custo das internações evitáveis no SUS em Pernambuco (2015–2025)</a></p><p class="date">2026</p></div>
+      <p class="org">Projeto independente · Python, SQL (DuckDB), R e Power BI</p>
+      <ul>
+        <li>Pipeline completo com 6,4 milhões de internações (microdados do DATASUS): coleta em Python, modelagem em SQL, análise e relatório em R/Quarto e painel no Power BI (modelo estrela, DAX e mapa).</li>
+        <li>A correção pela inflação mudou a conclusão: o gasto nominal subiu 42%, mas o real caiu 16% (R$ 1,56 bi em 11 anos), enquanto a taxa de internações evitáveis subiu de 91 para 102 por 10 mil habitantes.</li>
+      </ul>
+    </div>
+    <div class="item">
+      <div class="row"><p><a class="title" href="https://github.com/pedrosxlala-bit/sus-hospitalization-rates-rmr">Taxas de internação no SUS na Região Metropolitana do Recife (2025)</a></p><p class="date">2026</p></div>
+      <p class="org">Projeto independente · Python (pandas) e Power BI</p>
+      <ul><li>Taxa por mil habitantes nos 14 municípios a partir de dados do DATASUS e do IBGE; painel no Power BI com medidas em DAX e mapa coroplético.</li></ul>
+    </div>
+    <div class="item">
+      <div class="row"><p><a class="title" href="https://repositorio.ufpe.br/handle/123456789/69613">Impacto da pandemia de Covid-19 na morbidade hospitalar do SUS (2017–2025)</a></p><p class="date">2026</p></div>
+      <p class="org">Trabalho de Conclusão de Curso · Biomedicina, UFPE · artigo derivado em processo de publicação</p>
+      <ul>
+        <li>Nove anos de dados públicos de morbidade hospitalar do SUS, tratados e analisados integralmente em R, para medir como a pandemia alterou a demanda por internações.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Experiência</h2>
+    <div class="item">
+      <div class="row"><p><span class="title">Análises clínicas</span> · <span class="org">Hospital Correia Picanço</span></p><p class="date">7 meses</p></div>
+      <ul><li>Rotina de análises clínicas, incluindo análise do líquor (LCR), em hospital de referência em doenças infecciosas (meningite e HIV).</li></ul>
+    </div>
+    <div class="item">
+      <div class="row"><p><span class="title">Estágio em pesquisa (voluntário)</span> · <span class="org">Núcleo de Pesquisas em Ciências Ambientais, UNICAP</span></p><p class="date">2018 – 2019</p></div>
+      <ul><li>Pesquisa em biotecnologia ambiental, com pôster no X Simpósio Brasileiro de Engenharia Ambiental (2019); estágio voluntário também no Herbário UNICAP.</li></ul>
+    </div>
+    <div class="item">
+      <div class="row"><p><span class="title">Docência e extensão</span> · <span class="org">UNICAP</span></p><p class="date">2018 – 2019</p></div>
+      <ul><li>Bolsista do PIBID/CAPES (técnicas didáticas de incentivo à ciência); monitora de Anatomia I e de divulgação científica; responsável pelo projeto de extensão Católica IN.</li></ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Formação</h2>
+    <div class="item">
+      <div class="row"><p><span class="title">Bacharelado em Biomedicina</span> · <span class="org">Universidade Federal de Pernambuco (UFPE)</span></p><p class="date">2022 – 2026</p></div>
+    </div>
+    <div class="item">
+      <div class="row"><p><span class="title">Licenciatura em Ciências Biológicas</span> · <span class="org">Universidade Católica de Pernambuco (UNICAP)</span></p><p class="date">2017 – 2020</p></div>
+      <p class="muted">Láurea Acadêmica</p>
+    </div>
+  </section>
+
+  <div class="two">
+    <section>
+      <h2>Cursos</h2>
+      <ul>
+        <li>SQL · Fundação Getulio Vargas (24h, 2026)</li>
+        <li>Power BI · Microsoft (40h, 2026)</li>
+        <li>Introdução ao Python 1 e 2 · USP (180h, 2023)</li>
+        <li>Princípios da Programação · University of Edinburgh (40h, 2023)</li>
+        <li>Qualificação Industrial: produção e logística, segurança do trabalho, meio ambiente, petróleo e gás · Workplus (144h, 2016)</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Idiomas</h2>
+      <ul>
+        <li>Português · nativo</li>
+        <li>Inglês · avançado</li>
+        <li>Espanhol · intermediário</li>
+        <li>Italiano · básico</li>
+      </ul>
+    </section>
+  </div>
+</div>
+</body>
+</html>
